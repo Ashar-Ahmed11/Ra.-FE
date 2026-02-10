@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/static/css/main.69721cc9.css",
+    "main.js": "/static/js/main.6479c921.js",
+    "static/media/brandStory.png": "/static/media/brandStory.81f33a30025ca7e6931a.png",
+    "static/media/bodyCarousal.png": "/static/media/bodyCarousal.98284f222b6909882548.png",
+    "static/media/eastman-roman-bd.ttf": "/static/media/eastman-roman-bd.deaf0c0d34cecb70951d.ttf",
+    "static/media/SagrantinoRegular.TTF": "/static/media/SagrantinoRegular.089402abbe5cd4e96ab8.TTF",
+    "static/media/Twentieth Century.ttf": "/static/media/Twentieth Century.af55cfad9df1e318eabb.ttf",
+    "static/media/nukhbaLogo1.png": "/static/media/nukhbaLogo1.fc2f1af16539e30012b0.png",
+    "index.html": "/index.html",
+    "main.69721cc9.css.map": "/static/css/main.69721cc9.css.map",
+    "main.6479c921.js.map": "/static/js/main.6479c921.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.69721cc9.css",
+    "static/js/main.6479c921.js"
+  ]
+}
